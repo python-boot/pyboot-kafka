@@ -2,5 +2,5 @@
 logs
 __pycache__
 build
-pyboot_redis.egg-info
+pyboot_kafka.egg-info
 dist
